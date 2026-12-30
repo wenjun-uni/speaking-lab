@@ -2,7 +2,7 @@
 
 ![Speaking Lab](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/speaking-lab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/speaking-lab/)** · [Releases](https://github.com/wenjun-uni/speaking-lab/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/speaking-lab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/speaking-lab/)** · [Releases](https://github.com/wenjun-uni/speaking-lab/releases)
 
 Run an offline English speaking lesson with separate teacher and learner pages. The sample prompts, follow-up questions and word cards all use a park outing theme.
 

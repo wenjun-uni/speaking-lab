@@ -2,7 +2,7 @@
 
 ![Speaking Lab](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/speaking-lab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/speaking-lab/)** · [发布版本](https://github.com/wenjun-uni/speaking-lab/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/speaking-lab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/speaking-lab/)** · [发布版本](https://github.com/wenjun-uni/speaking-lab/releases)
 
 一堂可离线运行的双语口语课。教师用投屏页组织活动，学生用自测页练习。公开示例围绕一次公园出行展开，题目、追问、范例和词卡均为替换后的原创演示内容。
 
